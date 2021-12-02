@@ -6,3 +6,4 @@
   [2.4. Summary](2.4.-Summary)<br>
 [3. Application design](3.-Application-design)<br>
   [3.1. Gather requirements](3.1.-Gather-requirements)<br>
+  [3.2. Preview](3.2.-Preview)<br>
